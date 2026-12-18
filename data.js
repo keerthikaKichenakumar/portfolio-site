@@ -1,0 +1,56 @@
+/* ===== EDIT YOUR CONTENT HERE ===== */
+const DATA={
+ resumeUrl:"resume.pdf",
+ email:"keerthikamal1816@gmail.com", phone:"+91 8248560277", github:"github.com/KeerthikaKichenakumar", location:"Chennai, Tamil Nadu",
+ stats:[["70%+","less manual processing effort in the AI reimbursement system"],["40%","higher batch throughput with Spring Batch"],["85%+","unit test coverage at Wipro"],["8","independent AI engineering projects"]],
+ jobs:[
+ {name:"Bounteous x Accolite",role:"Senior Software Engineer, Java Full Stack and AI",dates:"May 2025 – July 2026",points:[
+  "Built backend microservices for an AI-powered Reimbursement System with LLM-based document verification, policy validation, duplicate detection and multi-step approvals, reducing manual processing effort by 70%+",
+  "Built React interfaces for document upload, status tracking, policy validation results and approvals",
+  "Used MySQL and Redis caching to speed up data retrieval and response times",
+  "Deployed and supported services on AWS with Docker, Kubernetes, release management and CI/CD",
+  "Built AI chatbots and workflow automation on DevRev with conversational flows, ticket management and intelligent routing",
+  "Built Cypress end-to-end suites covering about 8 pages and a JavaScript URL comparison utility to catch deployment regressions",
+  "Integrated an MCP server with Amazon Q to automate test-case generation",
+  "Led features from requirements to deployment, reviewed code and supported junior engineers"],
+  stack:["Java","Spring Boot","Spring AI","Python","React","MySQL","Redis","AWS","Docker","Kubernetes","Cypress","DevRev","MCP"]},
+ {name:"Mindgate Solutions",role:"Software Engineer, Java Full Stack",dates:"May 2024 – Feb 2025",points:[
+  "Built high-volume corporate banking microservices for real-time, security-sensitive transactions",
+  "Designed Spring Batch workflows with chunking, parallel execution, restartability, retry and skip, improving processing throughput by 40%",
+  "Built Kafka event-driven communication with consumer groups, partitioning, retries and Dead Letter Queues, plus SAGA and transactional Outbox patterns for data consistency",
+  "Built React modules for onboarding, cheque and cash transactions and multi-level approvals",
+  "Automated build, test and deployment with Jenkins and GitHub Actions",
+  "Implemented JWT and OAuth 2.0 security aligned with banking standards",
+  "Explored chatbot and digital-assistant use cases in AI knowledge-sharing sessions"],
+  stack:["Java 8/17","Spring Boot","Kafka","Spring Batch","PostgreSQL","JPA","JWT","OAuth 2.0","React","AWS","Docker","Jenkins"]},
+ {name:"Maveric Systems",role:"Software Engineer",dates:"Apr 2023 – May 2024",points:[
+  "Built full-stack features for the Engineer Excellence Portal covering employee lifecycle, project tracking and resource allocation, with Eureka service discovery",
+  "Collaborated on an AI-powered test automation platform for automated test-case generation",
+  "Improved maintainability and reduced coupling with SOLID principles and design patterns",
+  "Designed normalized JPA entity models and MySQL schemas"],
+  stack:["Java","Spring Boot","React","Eureka","JPA","MySQL","AWS"]},
+ {name:"Wipro",role:"Project Engineer",dates:"Jul 2021 – Mar 2023",points:[
+  "Delivered client-specific features for Fujitsu and resolved critical production issues",
+  "Implemented directed-graph logic with traversal and relationship-based processing",
+  "Maintained 85%+ unit test coverage with JUnit and Mockito and fixed quality issues found by SonarQube",
+  "Supported Docker-based deployments and production troubleshooting"],
+  stack:["Java","Spring Boot","Docker","JUnit 5","Mockito","SonarQube"]}],
+ projects:[
+  {title:"Enterprise Document Intelligence",text:"A question-answering system that retrieves information from enterprise documents and answers with source attribution, using relevance filtering and out-of-domain handling for reliability.",flow:["Python","LangChain","Hugging Face","ChromaDB","Groq","FastAPI"]},
+  {title:"Multi-Agent Content Pipeline",text:"Agents that research, generate, review and refine content, with coordination, shared state, conditional execution and feedback loops.",flow:["Python","LangGraph","LangChain","Prompt engineering"]},
+  {title:"Autonomous Coding Agent",text:"Interprets programming tasks, generates code, runs it in an isolated sandbox, evaluates results and fixes errors iteratively.",flow:["Python","LangGraph","Tool calling","Sandbox"]},
+  {title:"Agentic RAG with Live Data and Memory",text:"Decides whether to retrieve documents, call external tools and APIs, or use conversation context, with persistent memory across conversations.",flow:["Python","LangChain","LangGraph","ChromaDB","External APIs"]},
+  {title:"Evaluated and Guardrailed AI Agent",text:"Input and output validation, hallucination checks and structured responses, with automated regression tests and CI/CD to validate behavior.",flow:["Python","Guardrails","Pytest","GitHub Actions"]},
+  {title:"Enterprise Hybrid RAG",text:"Combines semantic vector search with keyword retrieval, using retrieval and ranking workflows for more relevant, grounded answers.",flow:["Python","LangChain","ChromaDB","BM25","Hugging Face"]},
+  {title:"Supervisor-Based Multi-Agent Orchestration",text:"A supervisor coordinates specialized agents, delegates tasks, manages shared state and controls execution, with persistent memory and human-in-the-loop control.",flow:["Python","LangGraph","Multi-agent","Human-in-the-loop"]},
+  {title:"Multi-Provider LLM Gateway",text:"Routes requests across model providers, manages usage budgets and rate limits, and fails over when a provider fails, as one central layer to control and monitor LLM access.",flow:["Python","FastAPI","OpenAI API","Claude API","Rate limiting","Fallback"]}],
+ skills:{"Backend":"Java 21, Spring Boot, Spring Cloud, Spring Security, Spring Data, REST, Microservices, SAGA, CQRS, Hibernate, Concurrency, Python",
+  "AI and agents":"Spring AI, LangChain, LangGraph, RAG, LLM integration, AI agents, MCP, Prompt engineering, Vector search, Chroma DB, Agentic AI on AWS",
+  "Data and messaging":"Kafka, PostgreSQL, MySQL, MongoDB, DynamoDB, Redis, Spring Batch",
+  "Cloud and DevOps":"EC2, S3, Lambda, SNS, SQS, ECS, CloudWatch, Docker, Jenkins, GitHub Actions, Maven",
+  "Frontend":"React, JavaScript, HTML, CSS",
+  "Quality and practice":"JUnit 5, Mockito, Cypress, SonarQube, Postman, Agile, Jira, GitHub Copilot, Amazon Q"},
+ education:{degree:"B.Tech, Computer Science and Engineering",college:"Rajiv Gandhi College of Engineering and Technology, Puducherry",years:"2017 – 2021"},
+ achievements:["Top Performer Recognition at Bounteous x Accolite","Built an agentic AI reimbursement system at the CTRL+AI+HACK hackathon","Delivered a business-critical production module in one week"],
+ certificates:[] /* {title,issuer,date,url} */
+};

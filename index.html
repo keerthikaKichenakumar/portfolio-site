@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Keerthika Kichenakumar, Java and Applied AI Engineer</title>
+<meta name="claude:search" content="Futuristic portfolio of a Java backend engineer moving into applied AI. A particle field follows the cursor and changes shape on scroll, with tilting career panels, projects and certifications.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@200..700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#03040c;--fg:#eef1ff;--mute:#9aa3c7;--a:#5ef2ff;--b:#a57bff;color-scheme:dark;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:300 17px/1.7 Sora,system-ui,sans-serif;overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#ring{position:fixed;left:0;top:0;width:36px;height:36px;margin:-18px;border:1px solid var(--a);border-radius:50%;pointer-events:none;z-index:9;transition:width .2s,height .2s,margin .2s,background .2s;display:none}
+#ring.big{width:72px;height:72px;margin:-36px;background:#5ef2ff1f}
+#bar{position:fixed;top:env(safe-area-inset-top,0);left:0;height:2px;background:linear-gradient(90deg,var(--a),var(--b));z-index:8}
+main{position:relative}section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:80px max(20px,calc((100vw - 1100px)/2))}
+h1,h2,h3{font-weight:600;line-height:1.1;letter-spacing:-.03em}
+h1{font-size:clamp(30px,8.4vw,108px);text-shadow:0 0 40px #03040c}h1 span{display:block}
+h2{font-size:clamp(32px,5vw,60px);margin-bottom:32px}h3{font-size:24px;margin-bottom:8px}
+.sub{font-size:clamp(19px,2.4vw,28px);margin:24px 0 8px;color:var(--a)}.m{color:var(--mute);max-width:52ch}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn{display:inline-block;padding:13px 26px;border-radius:40px;border:1px solid #5ef2ff66;color:var(--fg);text-decoration:none;font-weight:600;font-size:15px;background:#03040ccc;transition:transform .2s,box-shadow .3s}
+.btn:hover,.btn:focus-visible{box-shadow:0 0 32px #5ef2ff88}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px;perspective:1200px}
+.card{--x:50%;--y:50%;padding:30px;border-radius:24px;border:1px solid #ffffff1f;background:radial-gradient(360px at var(--x) var(--y),#a57bff38,transparent 70%),#0a0d1fd9;backdrop-filter:blur(8px);opacity:0;transform:translateY(70px) rotateX(25deg);transition:opacity .7s,transform .5s cubic-bezier(.2,.8,.2,1),border-color .3s}
+.card.in{opacity:1;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}.card:hover{border-color:var(--a)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.tags span{font-size:13px;border:1px solid #5ef2ff44;border-radius:20px;padding:3px 12px}
+.card p{margin-top:8px}.card img{max-width:100%;border-radius:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{opacity:1;transform:none;transition:none}}
+nav{position:fixed;top:env(safe-area-inset-top,0);left:0;right:0;z-index:7;display:flex;gap:22px;justify-content:center;overflow-x:auto;padding:14px;font-size:13px;background:#03040cc0;backdrop-filter:blur(10px)}nav a{color:var(--fg);text-decoration:none;white-space:nowrap}
+body::after{content:"";position:fixed;inset:-30%;z-index:-1;background:radial-gradient(circle at 25% 30%,#5b2bd655,transparent 35%),radial-gradient(circle at 75% 70%,#008ea855,transparent 35%);animation:au 18s ease-in-out infinite alternate}@keyframes au{to{transform:rotate(25deg) scale(1.2)}}
+h1 span+span,h2{background:linear-gradient(90deg,var(--a),var(--b),#ff8fd8,var(--a));background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;animation:sh 8s linear infinite}@keyframes sh{to{background-position:300%}}h2{padding-bottom:6px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}.tabs button{font:600 14px Sora,sans-serif;cursor:pointer}.tabs [aria-selected=true]{background:linear-gradient(90deg,var(--a),var(--b));color:#03040c}
+ul{padding-left:18px;margin-top:14px}li{margin:8px 0}li::marker{color:var(--a)}
+.nums{display:flex;flex-wrap:wrap;gap:40px;margin-top:36px}.nums div{max-width:200px;font-size:14px;line-height:1.4;color:var(--mute)}.nums b{display:block;font-size:48px;line-height:1.1;color:var(--a)}
+.mq{overflow:hidden;white-space:nowrap;padding:22px 0;border-block:1px solid #ffffff1f;font-size:26px;color:var(--mute)}.mq div{display:inline-block;animation:mq 40s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.big{font-size:clamp(17px,3vw,28px);overflow-wrap:anywhere}@media(max-width:900px){section:first-of-type{padding-top:40vh}}
+@media(prefers-reduced-motion:reduce){body::after,h1 span+span,h2,.mq div{animation:none}}
+</style>
+</head>
+<body><canvas id="c" aria-hidden="true"></canvas><div id="bar"></div>
+<nav><a href="#top">Home</a><a href="#journey">Experience</a><a href="#lab">AI projects</a><a href="#stack">Tech stack</a><a href="#edu">Education</a><a href="#contact">Contact</a></nav>
+<main><section id="top" data-shape="0"><h1><span>Keerthika</span><span>Kichenakumar</span></h1><p class="sub" id="role"></p>
+<p class="m">5+ years building secure, scalable systems in BFSI, enterprise support and internal platforms. I own features end to end, from design discussions to release.</p>
+<div class="btns" id="links"><a class="btn" href="#journey">See my impact</a><a class="btn" href="#contact">Contact me</a></div>
+<div class="nums" id="nums"></div></section>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+<section id="journey" data-shape="1"><h2>Value I delivered</h2><div class="tabs" id="tabs"></div><div id="job"></div></section>
+<section id="lab" data-shape="2"><h2>Independent AI projects</h2><div class="grid" id="proj"></div></section>
+<section id="stack" data-shape="3"><h2>Tech stack</h2><div class="grid" id="skills"></div></section>
+<section id="edu" data-shape="1"><h2>Education and recognition</h2><div class="grid" id="more"></div></section>
+<section id="contact" data-shape="0"><h2>Let’s build something intelligent</h2><div class="grid" id="talk"></div></section></main>
+<script src="data.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const tags=a=>`<div class="tags">${a.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`,list=a=>`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`,card=h=>`<article class="card">${h}</article>`;
+const D=DATA,gh="https://"+D.github;
+function job(i){const j=D.jobs[i];[...$("tabs").children].forEach((b,k)=>b.setAttribute("aria-selected",k==i));
+ $("job").innerHTML=`<article class="card in"><h3>${esc(j.name)}</h3><p class="m">${esc(j.role)}, ${esc(j.dates)}</p>${list(j.points)}${tags(j.stack)}</article>`}
+$("tabs").innerHTML=D.jobs.map(j=>`<button class="btn" role="tab">${esc(j.name)}</button>`).join("");[...$("tabs").children].forEach((b,i)=>b.onclick=()=>job(i));job(0);
+$("proj").innerHTML=D.projects.map(p=>card(`<h3>${esc(p.title)}</h3><p>${esc(p.text)}</p>${tags(p.flow)}`)).join("");$("lab").insertAdjacentHTML("beforeend",`<div class="btns"><a class="btn" href="${gh}" target="_blank" rel="noopener">See all projects on GitHub</a></div>`);
+$("nums").innerHTML=D.stats.map(x=>`<div><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join("");
+$("skills").innerHTML=Object.entries(D.skills).map(([k,v])=>card(`<h3>${esc(k)}</h3>${tags(v.split(", "))}`)).join("");
+const all=Object.values(D.skills).slice(0,4).join(", ").split(", ").join("  ✦  ");$("mq").textContent=all+"  ✦  "+all+"  ✦  ";
+const e=D.education;$("more").innerHTML=card(`<h3>${esc(e.degree)}</h3><p>${esc(e.college)}</p><p class="m">${esc(e.years)}</p>`)+card("<h3>Achievements</h3>"+list(D.achievements))+D.certificates.map(c=>card(`<h3>${esc(c.title)}</h3><p>${esc(c.issuer)}, ${esc(c.date)}</p>${c.url?`<a href="${esc(c.url)}">View</a>`:""}`)).join("");
+$("talk").innerHTML=[["Email",D.email,"mailto:"+D.email],["Phone",D.phone,"tel:"+D.phone.replace(/ /g,"")],["GitHub",D.github,gh],["Location",D.location]].map(([k,v,u])=>card(`<p class="m">${k}</p><p class="big">${u?`<a href="${esc(u)}" target="_blank" rel="noopener" style="color:inherit">${esc(v)}</a>`:esc(v)}</p>`)).join("");
+if(D.resumeUrl)$("links").innerHTML+=`<a class="btn" href="${esc(D.resumeUrl)}" download>Download resume</a>`;
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches,fine=matchMedia("(pointer:fine)").matches;
+/* typed, decoding role line */
+const title="Senior Software Engineer | Java and AI",G="01<>/{}#";let f=0;
+if(still)$("role").textContent=title;else{const iv=setInterval(()=>{f++;$("role").textContent=[...title].map((ch,i)=>i<f/2||ch==" "?ch:i<f/2+6?G[Math.random()*G.length|0]:"").join("");if(f/2>title.length)clearInterval(iv)},30)}
+/* particle field: one point cloud that reshapes per section */
+const cv=$("c"),x=cv.getContext("2d"),N=innerWidth<700?600:1400,T=Math.PI*2;let W,H,shape=0;const m={x:-999,y:-999},r={x:-999,y:-999};
+/* the initials KK, sampled into points */
+const K=(()=>{const c=document.createElement("canvas");c.width=260;c.height=160;const g=c.getContext("2d");g.font="700 150px Arial,sans-serif";g.textAlign="center";g.fillText("KK",130,135);const d=g.getImageData(0,0,260,160).data,q=[];for(let y=0;y<160;y+=2)for(let z=0;z<260;z+=2)if(d[(y*260+z)*4+3]>128)q.push([(z-130)/85,(y-82)/85,Math.random()*.16-.08]);return q.sort(()=>Math.random()-.5)})();
+const S=[
+ i=>K[i%K.length],
+ i=>{const t=i/N,a=t*T*4+(i%2)*Math.PI;return[Math.cos(a)*.55,t*2.6-1.3,Math.sin(a)*.55]},
+ i=>{const n=Math.ceil(Math.cbrt(N)),g=v=>v/(n-1)*1.6-.8;return[g(i%n),g((i/n|0)%n),g(i/n/n|0)]},
+ i=>{const a=i*T/N*37,b=i*T/N;return[(1+.3*Math.cos(a))*Math.cos(b),.3*Math.sin(a),(1+.3*Math.cos(a))*Math.sin(b)]}];
+const P=Array.from({length:N},()=>({x:Math.random()*4-2,y:Math.random()*4-2,z:Math.random()*4-2,ox:0,oy:0}));
+function size(){const d=devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0)}
+function draw(t){
+ x.clearRect(0,0,W,H);x.globalCompositeOperation="lighter";
+ const wide=W>900,cx=wide&&shape==0?W*.72:W/2,R=Math.min(W,H)*.36,a=still?0:shape?t*.00025+(m.x>0?m.x/W-.5:0):Math.sin(t*.0007)*.45,ca=Math.cos(a),sa=Math.sin(a);
+ P.forEach((o,i)=>{const s=S[shape](i),k=still?1:.045;o.x+=(s[0]-o.x)*k;o.y+=(s[1]-o.y)*k;o.z+=(s[2]-o.z)*k;
+  const X=o.x*ca-o.z*sa,Z=o.x*sa+o.z*ca,z=3/(3+Z);let px=cx+X*R*z,py=(!wide&&shape==0?H*.22:H/2)+o.y*R*z;
+  const dx=px+o.ox-m.x,dy=py+o.oy-m.y,d=Math.hypot(dx,dy);if(d<130&&d>1){o.ox+=dx/d*(130-d)*.12;o.oy+=dy/d*(130-d)*.12}
+  o.ox*=.9;o.oy*=.9;x.globalAlpha=Math.max(.1,(z-.6))*(shape==0?1:.55);x.fillStyle=i%3?"#5ef2ff":"#a57bff";x.fillRect(px+o.ox,py+o.oy,z*2,z*2)});
+}
+size();addEventListener("resize",()=>{size();if(still)draw(0)});
+const loop=t=>{draw(t);requestAnimationFrame(loop)};still?draw(0):loop(0);
+addEventListener("pointermove",e=>{m.x=e.clientX;m.y=e.clientY;
+ const el=e.target.closest(".card,.btn");if(!el||still)return;
+ const b=el.getBoundingClientRect(),u=(e.clientX-b.left)/b.width-.5,v=(e.clientY-b.top)/b.height-.5;
+ if(el.matches(".card")){el.style.setProperty("--x",(u+.5)*100+"%");el.style.setProperty("--y",(v+.5)*100+"%");el.style.setProperty("--ry",u*10+"deg");el.style.setProperty("--rx",-v*10+"deg")}else el.style.transform=`translate(${u*12}px,${v*12}px)`});
+document.addEventListener("pointerout",e=>{const el=e.target.closest(".card,.btn");if(el&&!el.contains(e.relatedTarget)){el.style.transform="";el.style.removeProperty("--rx");el.style.removeProperty("--ry")}});
+addEventListener("scroll",()=>{$("bar").style.width=scrollY/(document.body.scrollHeight-innerHeight)*100+"%";
+ document.querySelectorAll("section").forEach(s=>{if(s.getBoundingClientRect().top<innerHeight/2)shape=+s.dataset.shape});if(still)draw(0)},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add("in")));
+document.querySelectorAll(".card").forEach(c=>io.observe(c));
+if(!still)document.querySelectorAll("[data-n]").forEach(el=>{const n=+el.dataset.n,s=performance.now(),go=t=>{const k=Math.min(1,(t-s)/1500);el.textContent=Math.round(n*k);if(k<1)requestAnimationFrame(go)};requestAnimationFrame(go)});
+</script>
+</body>
+</html>
