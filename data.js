@@ -1,6 +1,6 @@
 /* ===== EDIT YOUR CONTENT HERE ===== */
 const DATA={
- resumeUrl:"resume.pdf",
+ resumeUrl:"Keerthika_K_JavaFullStack+AI_5yrs",
  email:"keerthikamal1816@gmail.com", phone:"+91 8248560277", github:"github.com/KeerthikaKichenakumar", location:"Chennai, Tamil Nadu",
  stats:[["70%+","less manual processing effort in the AI reimbursement system"],["40%","higher batch throughput with Spring Batch"],["85%+","unit test coverage at Wipro"],["8","independent AI engineering projects"]],
  jobs:[
@@ -52,5 +52,5 @@ const DATA={
   "Quality and practice":"JUnit 5, Mockito, Cypress, SonarQube, Postman, Agile, Jira, GitHub Copilot, Amazon Q"},
  education:{degree:"B.Tech, Computer Science and Engineering",college:"Rajiv Gandhi College of Engineering and Technology, Puducherry",years:"2017 – 2021"},
  achievements:["Top Performer Recognition at Bounteous x Accolite","Built an agentic AI reimbursement system at the CTRL+AI+HACK hackathon","Delivered a business-critical production module in one week"],
- certificates:[] /* {title,issuer,date,url} */
+ certificates:[{title:"AI for All: From Basics to GenAI Practice",issuer:"NVIDIA",date:"Dec 17, 2026",url:"Certificate-Nvidia1.pdf"}] /* {title,issuer,date,url} */
 };
